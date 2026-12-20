@@ -1,0 +1,22 @@
+/* Identidade Farias Tele Rações — azul vibrante + amarelo (cores da marca), navy para texto e contraste. */
+:root {
+  --navy: #0b1a3a; --navy-2: #13275a; --navy-3: #1d3672;
+  --azul: #1452d6; --azul-2: #0f43b4; --azul-3: #0a3592; --azul-claro: #e8f0ff; --azul-borda: #c9d9fb;
+  --amarelo: #ffc21a; --amarelo-2: #f2ad00; --amarelo-claro: #fff6d6;
+  --verde: #12855a; --verde-claro: #e4f6ee; --zap: #1fa855; --zap-2: #178a45;
+  --vermelho: #d93a3a; --vermelho-claro: #fdeceb; --laranja: #ef6c1a;
+  --bg: #f4f6fb; --superficie: #ffffff; --superficie-2: #f8faff;
+  --tinta: #0b1a3a; --tinta-2: #46557a; --tinta-3: #7a87a6; --linha: #e1e7f2; --linha-2: #cfd8ea;
+
+  --r-xs: 6px; --r-sm: 10px; --r-md: 14px; --r-lg: 20px; --r-xl: 28px; --r-pill: 999px;
+  --sombra-1: 0 1px 2px rgb(11 26 58 / .06), 0 1px 1px rgb(11 26 58 / .04);
+  --sombra-2: 0 6px 18px -6px rgb(11 26 58 / .16), 0 2px 4px rgb(11 26 58 / .05);
+  --sombra-3: 0 22px 48px -18px rgb(11 26 58 / .32);
+  --foco: 0 0 0 3px rgb(20 82 214 / .28);
+
+  --f-titulo: 'Bricolage Grotesque', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --f-corpo: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --larg: 1320px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --cab-h: 76px;
+}
